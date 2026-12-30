@@ -115,7 +115,7 @@
 
     .levels li {
       display: grid;
-      grid-template-columns: 62pt 1fr;
+      grid-template-columns: 78pt 1fr;
       align-items: center;
       font-size: 9pt;
       color: var(--grey);
@@ -168,11 +168,22 @@
     .job-date { font-weight: 700; color: var(--red); white-space: nowrap; }
     .job-place { font-style: italic; color: var(--grey); }
 
+    .client {
+      margin-top: 6pt;
+      padding-left: 5pt;
+      border-left: 3pt solid var(--red);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--ink);
+    }
+
+    .client span { font-weight: 400; font-style: italic; color: var(--grey); }
+
     .points {
       list-style: none;
-      margin-top: 5pt;
+      margin-top: 3pt;
       display: grid;
-      gap: 5.5pt;
+      gap: 3pt;
     }
 
     .points li {
@@ -222,7 +233,7 @@
 
     <header>
       <div class="name">SORO KINIGNARI ZAKARIA</div>
-      <div class="title">Data Analyst — Économiste du Développement</div>
+      <div class="title">Data Analyst — Power BI &amp; Power Platform</div>
       <div class="contact">
         Abidjan, Côte d’Ivoire<span class="sep">|</span><a href="mailto:sorokinignari@gmail.com">sorokinignari@gmail.com</a><span
           class="sep">|</span><a href="tel:+2250173980053">+225 01 73 98 00 53</a> / <a
@@ -244,21 +255,23 @@
         <section>
           <h2>Profil</h2>
           <p>
-            Passionné par l’analyse de données, curieux et méthodique, capable de transformer des chiffres complexes
-            en insights exploitables pour soutenir la prise de décision stratégique. Certifié Microsoft Power&nbsp;BI
-            (PL-300), je maîtrise Python, SQL, R, Excel et Power&nbsp;BI.
+            Data Analyst certifié Microsoft Power&nbsp;BI (PL-300). Je construis des applications Power&nbsp;Apps, des
+            flux Power&nbsp;Automate et des tableaux de bord Power&nbsp;BI, et j’automatise la collecte et le contrôle
+            qualité des données. Curieux et méthodique, je transforme des données dispersées en outils utiles au
+            pilotage.
           </p>
         </section>
 
         <section>
           <h2>Outils</h2>
           <ul class="levels">
-            <li>Superset <span class="bar"><i style="width:75%"></i></span></li>
             <li>Power BI <span class="bar"><i style="width:80%"></i></span></li>
-            <li>SQL <span class="bar"><i style="width:83%"></i></span></li>
+            <li>Power Apps <span class="bar"><i style="width:65%"></i></span></li>
+            <li>Power Automate <span class="bar"><i style="width:60%"></i></span></li>
             <li>Excel <span class="bar"><i style="width:87%"></i></span></li>
+            <li>SQL <span class="bar"><i style="width:82%"></i></span></li>
+            <li>Superset <span class="bar"><i style="width:75%"></i></span></li>
             <li>Python <span class="bar"><i style="width:70%"></i></span></li>
-            <li>R <span class="bar"><i style="width:60%"></i></span></li>
           </ul>
         </section>
 
@@ -266,7 +279,7 @@
           <h2>Langues</h2>
           <ul class="levels">
             <li>Français <span class="bar"><i style="width:95%"></i></span></li>
-            <li>Anglais B2 <span class="bar"><i style="width:65%"></i></span></li>
+            <li>Anglais <span class="bar"><i style="width:50%"></i></span></li>
           </ul>
         </section>
 
@@ -311,17 +324,22 @@
             <span class="job-date">Juin 2025 – Présent</span>
           </div>
           <div class="job-place">Abidjan, Côte d’Ivoire</div>
+          <div class="client">Société Ivoirienne de Raffinage (SIR)</div>
           <ul class="points">
-            <li>Conception et déploiement d’un <strong>dashboard 360° client</strong> sur Apache Superset, basé sur des
-              données anonymisées.</li>
-            <li>Contribution à l’écriture de <strong>requêtes SQL</strong> pour alimenter une application et préparer
-              les données d’entraînement d’un <strong>chatbot</strong>.</li>
-            <li>Développement d’un outil de <strong>cartographie des compétences</strong> via Excel pour optimiser la
-              gestion des talents.</li>
-            <li>Contribution à la mise en place d’une <strong>pipeline d’intégration de données</strong> (DBT, Dagster)
-              au sein de l’équipe Data Engineering.</li>
-            <li>Participation active aux réunions de cadrage pour la définition des besoins clients et des
-              orientations analytiques.</li>
+            <li>Construction d’applications <strong>Power Apps</strong> préremplies depuis <strong>SAP</strong> et <strong>SQL Server</strong>, avec flux <strong>Power Automate</strong>.</li>
+            <li>Module de saisie des <strong>intentions de commande</strong> rattachées aux factures.</li>
+            <li>Présentation aux utilisateurs et évolution des apps selon leurs retours.</li>
+          </ul>
+          <div class="client">Direction Générale des Douanes de Côte d’Ivoire</div>
+          <ul class="points">
+            <li>Écriture de <strong>requêtes SQL</strong> (PostgreSQL) pour alimenter une application et préparer les données d’entraînement d’un <strong>chatbot</strong>.</li>
+            <li>Conception d’un <strong>dashboard 360°</strong> sur Apache Superset (données anonymisées).</li>
+            <li>Contribution à la <strong>pipeline d’intégration de données</strong> (dbt, Dagster).</li>
+            <li><strong>Cadrage de projet</strong> : recueil des besoins et orientations analytiques.</li>
+          </ul>
+          <div class="client">SaH Analytics International <span>— interne</span></div>
+          <ul class="points">
+            <li>Outil Excel de <strong>cartographie des compétences</strong> pour la gestion des talents.</li>
           </ul>
         </section>
 
@@ -338,37 +356,38 @@
                 sur Microsoft Learn</a></div>
           </div>
           <ul class="points">
-            <li><strong>IBM — Cognitive Class</strong> (2025) : Data Science 101, Data Analysis with Python, Data
-              Visualization with Python, Python 101 for Data Science, Data Science Methodology, Data Science Tools,
-              SQL and Relational Databases 101.</li>
-            <li><strong>IBM — Projets guidés</strong> (2025) : Customer Clustering with KMeans ; Create Tables and Load
-              Data in PostgreSQL using pgAdmin.</li>
-            <li><strong>Udemy</strong> (2025) : Mastering Data Magic (Power BI + Tableau + SQL) ; The Complete SQL
-              Course: From Zero to Data Analyst.</li>
+            <li><strong>IBM — Cognitive Class</strong> (2025) : 7 cours (Data Science, Python, Data Visualization, SQL) et 2 projets guidés (KMeans, PostgreSQL).</li>
+            <li><strong>Udemy</strong> (2025) : Mastering Data Magic (Power BI, Tableau, SQL) ; The Complete SQL Course.</li>
           </ul>
         </section>
 
         <section>
           <h2>Projets</h2>
           <div class="project">
+            <h3>West Africa Rice &amp; Climate — pipeline dbt et dashboard Power BI</h3>
+          <ul class="points">
+            <li><strong>Dashboard Power BI</strong> croisant <strong>commerce</strong> (BACI), <strong>production</strong> (FAOSTAT), <strong>prix</strong> (PAM) et <strong>météo</strong> du riz, centré sur la Côte d’Ivoire.</li>
+            <li>Alimenté par un modèle en étoile <strong>dbt</strong> (207 000 flux commerciaux 1995-2023, 137 pays, 102 000 relevés météo), 124 tests qualité et une orchestration <strong>Dagster</strong>.</li>
+          </ul>
+          </div>
+          <div class="project">
+            <h3>Dashboard Power BI — Enquête climat social (SNEDAI)</h3>
+          <ul class="points">
+            <li>5 écrans (80 répondants, 10 thèmes) : constat global, analyse par thème, écarts par direction, leviers de reconnaissance.</li>
+            <li>Règle d’anonymat (5 répondants min.), <strong>note de présentation</strong> à la direction.</li>
+          </ul>
+          </div>
+          <div class="project">
             <h3>Analyse Avancée des Données de Prêts Bancaires</h3>
-            <ul class="points">
-              <li>Création d’une suite de <strong>tableaux de bord interconnectés</strong> offrant des informations
-                dynamiques et complètes sur les données de prêts.</li>
-              <li>Utilisation de <strong>Power BI</strong> (Power Query et DAX) pour la modélisation et la
-                visualisation des données.</li>
-            </ul>
+          <ul class="points">
+            <li><strong>Tableaux de bord interconnectés</strong> sous <strong>Power BI</strong> (Power Query, DAX).</li>
+          </ul>
           </div>
           <div class="project">
             <h3>Analyse du Churn — Entreprise de Télécommunications Fictive</h3>
-            <ul class="points">
-              <li>Identification des <strong>profils à risque</strong> et des principaux facteurs contribuant au
-                churn.</li>
-              <li>Évaluation de l'<strong>impact financier</strong> du churn sur l’entreprise.</li>
-              <li>Développement d’un <strong>modèle prédictif</strong> pour anticiper le churn.</li>
-              <li>Utilisation de <strong>Python, SQL, Streamlit et Power BI</strong> pour l’analyse et la
-                visualisation des données.</li>
-            </ul>
+          <ul class="points">
+            <li>Identification des <strong>profils à risque</strong>, évaluation de l’<strong>impact financier</strong> du churn et <strong>modèle prédictif</strong> pour l’anticiper (Python, SQL, Streamlit, Power BI).</li>
+          </ul>
           </div>
         </section>
       </main>
